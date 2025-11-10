@@ -1,0 +1,589 @@
+.profile-container {
+
+    /* background-color: white; */
+    margin: 19px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.profileHead {
+    color: white;
+    position: relative;
+    background-image: url('./profile_bg.png');
+    background-size: cover;
+    background-position: center;
+
+    /* background-color: rgb(247, 135, 8); */
+    display: flex;
+    flex-direction: row;
+    padding: 20px;
+    gap: 20px;
+}
+
+
+.profile-panelGroup {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+
+}
+
+.profile-panelGroup header {
+
+    border: 1px solid lightgray;
+    color: #ffbd2e;
+    font-weight: bold;
+    background-color: whitesmoke;
+    padding: 25px 20px;
+
+}
+
+.profile-panelGroup .panel-body {
+    max-height: 0;
+    opacity: 0;
+    /* margin: 10px; */
+    display: flex;
+    flex-direction: column;
+    transition: max-height 0.5s ease-out;
+
+
+}
+
+.profile-panelGroup .panel-body.show {
+    max-height: 3000px;
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    opacity: 1;
+    gap: 10px;
+
+
+}
+
+
+.profile-panelGroup h3 {
+    color: #ffbd2e;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+
+}
+
+.profile-panelGroup h3 div {
+    white-space: nowrap;
+
+
+
+}
+
+.profile-panelGroup h3 span {
+    border-top: 2px solid #eee;
+    display: inline-block;
+    width: 999em;
+    height: 2px;
+
+}
+
+.profile-panelGroup .panel-body .panel-row {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    
+
+}
+
+.profile-panelGroup .panel-body .panel-row .inputLabel {
+    flex: 40%;
+    padding: 7px;
+    border: 1px solid lightgray;
+    
+}
+
+.profile-panelGroup .panel-body .panel-row .inputArea {
+    flex: 60%;
+    padding: 5px;
+}
+
+.profile-panelGroup .panel-body .panel-row div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 23%;
+
+}
+
+.profile-panelGroup .panel-body .panel-row div .input-group {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    background-color: #eee;
+    border: 1px solid lightgray;
+    border-radius:  5px 12px 12px 5px;
+
+
+}
+
+.profile-panelGroup .panel-body .panel-row div .input-group span {
+      color: #555;
+    padding: 5px 8px;
+    border-right: 1px solid lightgray;
+
+}
+
+.profile-panelGroup .panel-body .panel-row div .input-group input {
+
+    border: 0px solid transparent;
+    background-color: #eee;
+    all: unset;
+
+}
+
+
+.profile-panelGroup .panel-body .panel-row .trdwidth {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 31%;
+
+}
+
+.profile-panelGroup .panel-body .panel-row .halfwidth {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 50%;
+
+}
+
+
+
+.profile-panelGroup .panel-body .panel-row div label span {
+    color: red;
+
+}
+
+
+
+.profile-panelGroup .select-itemX {
+    all: unset;
+    background-color: #eee;
+    border: 1px solid lightgray;
+    padding: 8px 12px;
+    border-radius: 12px;
+    padding-right: 20px;
+      color: #555;
+
+
+} 
+ 
+.profile-panelGroup .select-itemX:focus {
+    border: 1px solid skyblue;
+    box-shadow: 0 0 10px rgba(0, 128, 255, 0.3);
+}
+
+
+
+.profile-panelGroup .select-itemY {
+    all: unset;
+    border: 1px solid lightgray;
+    padding: 8px 12px;
+    border-radius: 12px;
+    padding-right: 20px; 
+
+    background-color: #fff;
+
+
+
+}
+
+ 
+.profile-panelGroup .select-itemY:focus {
+    border: 1px solid skyblue;
+    box-shadow: 0 0 10px rgba(0, 128, 255, 0.3);
+}
+
+
+
+
+.profile-panelGroup .footer {
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+
+.profile-panelGroup .footer button {
+    all: unset;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ece9d8;
+    border: 1px solid lightgray;
+    box-shadow: 0 5px 5px rgba(80, 80, 80, .12);
+    border-radius: .75em;
+    width: 20%;
+    padding: 6px 12px;
+
+}
+
+.profile-panelGroup .footer button:hover{
+    background-color: gainsboro;
+}
+
+
+
+.profile-panelGroup table {
+    border: 1px solid lightgray;
+
+    border-collapse: separate;
+    border-spacing: 0 3px;
+
+
+}
+
+.profile-panelGroup table th {
+    padding: 5px;
+    background-color: whitesmoke;
+  color: #555;
+
+}
+
+.profile-panelGroup table tbody td {
+
+    color: red;
+    text-align: center;
+    padding: 20px 20px;
+    border-radius: 12px;
+
+
+}
+
+.profile-panelGroup table tbody td:hover {
+
+
+
+    background-color: gainsboro;
+
+
+
+}
+
+.add-document-btn button {
+
+    all: unset;
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    background-color: #ece9d8;
+    border: 1px solid lightgray;
+    box-shadow: 0 5px 5px rgba(80, 80, 80, .12);
+    border-radius: .75em;
+    float: right;
+    margin-bottom: 10px;
+    padding: 6px 12px;
+}
+.add-document-btn:hover{
+    background-color: gainsboro;
+}
+
+
+.profileHead .iconHolder {
+
+
+    display: block;
+    height: 27px;
+    width: 27px;
+    background: #ffbd2e;
+    border-radius: 3px;
+    transform: rotate(45deg);
+    content: "";
+    /* z-index: -1; */
+    transition: all 500ms ease;
+    box-shadow: 0 2px 4px #3c3a3a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+}
+
+
+
+
+.profileHead .infos {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+  
+}
+
+.profileHead .infos div {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.profileHead .infos div .icon {
+    color: black;
+    position: absolute;
+    padding-left: 6px;
+    /* right: 5px; */
+
+
+}
+
+.profileHead .infos div:hover .iconHolder {
+    transform: rotate(-45deg);
+}
+
+
+
+
+
+
+
+.password-Container {
+
+
+    margin: 19px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    border-radius: 4px;
+    border: 1px solid lightgray;
+
+}
+
+.password-Container header {
+
+    border: 1px solid lightgray;
+
+}
+
+.password-Container header div {
+    margin-left: 15px;
+    padding: 20px 25px;
+    border-bottom: 3px solid gold;
+    display: inline-block;
+
+}
+
+
+.password-Container .password-body-cont {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* align-items: center; */
+}
+
+.password-Container .password-body-cont .row {
+    display: flex;
+    flex-direction: row;
+    border: 1px solid whitesmoke;
+    gap: 20px;
+
+    padding: 40px;
+}
+
+.password-body-cont .row .label {
+    text-align: end;
+    width: 25%;
+    white-space: nowrap;
+
+}
+
+.password-body-cont .row .label span {
+  color :red;
+
+}
+
+.password-body-cont .row .input-div {
+    position: relative;
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid lightgray;
+    border-radius: 8px;
+    padding: 6px; 
+}
+
+.password-body-cont .row .input-div span {
+    color: red;
+    position: absolute;
+    font-size: 12px;
+    top: 40px;
+    
+
+    
+}
+
+.password-body-cont .row .input-div input {
+
+    all: unset;
+    width: 100%;
+
+}
+
+
+.password-Container body {}
+
+.password-Container footer {
+    padding: 10px;
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: row;
+    gap: 35px;
+    border: 1px solid lightgray;
+}
+.password-Container footer div { 
+    width: 25%;
+   
+}
+
+.password-Container footer button {
+
+    all: unset;
+    padding: 5px 40px;
+    box-shadow: 0 5px 5px rgba(206, 205, 205, 0.12);
+    background-color: #ece9d8;
+    color: dimgray;
+    border: 1px solid silver;
+    transition: all ease-in-out .1s;
+    border-radius: .75em;
+    text-align: center;
+    /* margin-left: 27%; */
+}
+
+.password-Container footer button:hover{
+    background-color: gainsboro;
+}
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 1019px) {
+
+    .profileHead {
+        /* color: white;
+        position: relative;
+        background-image: url('./profile_bg.png');
+        background-size: cover;
+        background-position: center;
+   
+        display: flex; */
+        flex-direction: column !important; 
+        /* padding: 20px;
+        gap: 20px; */
+    }
+    .profileHead .imgHolder {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      
+      padding: 4px;
+
+      background-color: rgba(127,129,131,.501)!important;
+    box-shadow: 5px 5px 10px 0 #624949;
+     border-radius: 5px;
+
+    }
+
+    .profileHead .infos {
+     
+      gap: 15px;
+    }
+    
+    
+    .profile-panelGroup {
+        display: flex;
+        flex-direction: column;
+        background-color: white;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+    
+    }
+
+
+}
+ 
+@media screen and (max-width:874px) {
+
+    .profile-panelGroup .panel-body .panel-row {
+        
+        flex-direction: column  ;
+        gap: 10px;
+        
+    
+    }
+
+    .profile-panelGroup .panel-body .panel-row div {
+       
+        width: 100% !important;
+    
+    }
+
+    .profile-panelGroup .footer button {
+      
+        width: 100% !important;
+        
+    
+    }
+
+    .password-Container .password-body-cont .row {
+       flex-direction: column !important;
+    }
+    .password-body-cont .row .input-div {
+         
+        width: 100% !important; 
+       
+    }
+
+    .password-Container .password-body-cont .row {
+        padding: 40px 15px  !important;
+    }
+
+    .password-body-cont .row .label {
+        text-align: start !important;
+ 
+    
+    }
+
+
+
+    .password-Container footer div {
+       
+        display: none !important;
+       
+    }
+    
+    .password-Container footer button {
+    
+    width: 100% !important;
+    }
+    .password-Container .password-body-cont .row {
+       
+        gap: 10px !important;  
+    }
+
+}
+

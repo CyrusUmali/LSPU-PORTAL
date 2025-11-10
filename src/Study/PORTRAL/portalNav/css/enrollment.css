@@ -1,0 +1,437 @@
+.enroll-container {
+
+    margin: 19px;
+    background-color: white;
+    border-radius: 5px;
+    border: 1px solid lightgray;
+
+}
+
+.enroll-header {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    background-color: whitesmoke;
+    padding: 10px;
+    border-bottom: 2px solid gold;
+
+}
+
+.enroll-id {
+    display: flex;
+    flex-direction: column;
+    width: 15%;
+
+
+
+}
+
+
+.enroll-body {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.enroll-body-content {
+    background-color: lightgray;
+    padding: 18px;
+    background-image: url("./bg1.png");
+    background-position: center;
+    background-size: cover;
+    box-shadow: 0 0 15px rgba(0, 0, 0, .15);
+    border-radius: 1.15em;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+
+}
+
+.enroll-body-content h3 {
+
+    text-shadow: 0 2px 10px #fff;
+    color: #2baab1;
+    font-weight: 400;
+    line-height: 20px;
+    text-transform: none;
+    font-size: 17px;
+    position: relative;
+    bottom: -10px;
+
+}
+
+.enroll-body-content div {
+    /* border-radius: 1.15em; */
+}
+
+
+.enroll-body-row {
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 1.15em;
+    background-color: rgba(255, 255, 255, .25);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 15px;
+
+
+}
+
+.enroll-body-row div {
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    gap: 10px;
+    /* background-color: red; */
+}
+
+.enroll-footer {
+    /* background-color: orange; */
+}
+
+.enroll-footer div {
+    display: flex;
+    padding-bottom: 10px;
+    /* justify-content: space-between; */
+    /* align-items: center;    */
+}
+
+.enroll-footer div a {
+    margin-left: 86%;
+    color: #fff;
+    text-shadow: 0 -1px 0 rgba(0, 0, 0, .25);
+    background-color: #ffbd2e;
+    border-color: #ffbd2e;
+    box-shadow: 0 10px 15px rgba(30, 144, 255, .2);
+    border-radius: .75em;
+    padding: 8px 12px;
+    font-size: 14px;
+    width: 12%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+
+
+.enroll-subjects {
+    border: 1px solid lightgray;
+    overflow: hidden;
+    /* background-color: rebeccapurple; */
+}
+
+.enroll-subjects header {
+    border: 1px solid lightgray;
+    border-bottom: 2px solid gold;
+    padding: 10px;
+    background-color: whitesmoke;
+    display: flex;
+    flex-direction: column;
+}
+
+.enroll-subjects-body {
+
+    /* background-color: #2baab1; */
+    /* margin: 10px; */
+    padding: 10px 10px 0px 10px;
+    margin-right: -15px;
+    margin-left: -15px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+
+}
+
+
+.enroll-subjects-semester {
+    padding-left: 15px !important;
+    background-color: lavender;
+    /* margin: 10px -10px;      */
+
+    width: 100%;
+}
+
+.enroll-subjects-semester span {
+    color: red;
+    font-weight: bold;
+}
+
+.enroll-subject-item {
+
+    /* padding-left: 15px!important; */
+    width: 47%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* padding: 10px; */
+    /* background-color: #ffbd2e; */
+    /* height: 33px; */
+    border: 1px solid lightgray;
+    border-radius: 4px 4px 4px 4px;
+    gap: 10px;
+
+}
+
+.enroll-subject-item div {
+    background-color: whitesmoke;
+    border: 1px solid lightgray;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 10px 13px;
+    border-radius: 4px 0px 0px 4px;
+
+}
+
+.enroll-subject-item b {
+    padding-left: 10px;
+
+}
+
+.enroll-subject-item span {
+    color: green;
+    margin-left: auto;
+    padding-right: 10px;
+
+
+}
+
+.enroll-item-required {
+    color: white !important;
+    background-color: lightseagreen !important;
+    padding: 0px 8px;
+    /* padding-right: 10px !important; */
+    border-radius: 10px;
+    margin-right: 10px;
+
+}
+
+
+.enroll-summary {
+    margin: 20px;
+
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+.enroll-summary header {
+    border: 1px dashed lightgray;
+    /* background-color: lightgray; */
+    background-image: url("./bg1.png");
+    background-position: center;
+    background-size: cover;
+
+    padding: 8px;
+}
+
+.enroll-summary-body {
+    width: 100%;
+    height: 100%;
+    /* background-color: #2baab1; */
+    display: grid !important;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+
+}
+
+.enroll-summary-body div {
+    padding: 8px;
+    border: 1px dashed silver;
+
+}
+
+
+
+.enroll-section {
+    background-color: lavender !important;
+    border-radius: 10px;
+    padding: 16px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+
+}
+
+.enroll-section-body {
+    background-color: whitesmoke;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    padding: 15px;
+    gap: 30px;
+
+}
+
+.enroll-section-body-item {
+    /* background-color: orange; */
+    width: 33%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+
+}
+
+.enroll-section-body-item div {
+    display: flex;
+    /* justify-content: center; */
+    gap: 10px;
+    align-items: center;
+    flex-direction: row;
+    background-color: white;
+    border: 1px solid lightgray;
+    overflow: hidden;
+    border-radius: 6px;
+
+}
+
+.enroll-section-body-item div div {
+
+    background-color: rgb(235, 233, 233);
+    padding: 6px 11px;
+    /* border-radius: 4px 0px 0px 4px; */
+    border: 1px solid lightgray;
+}
+
+.enroll-subject-sched {
+    border-radius: 8px;
+    border: 1px solid lightgray;
+    background-color: white;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+
+}
+
+ 
+.enroll-subject-sched header {
+    background-image: url("./bg1.png");
+    background-position: center;
+    background-size: cover;
+    padding: 10px;
+    display: flex;
+    gap: 10px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.enroll-subject-sched header:hover {
+    background-image: none;
+    background-color: blue !important;
+    color: white;
+
+
+}
+
+.enroll-subject-sched-body {
+    /* padding: 10px; */
+    opacity: 0;
+    font-size: 12px;
+    overflow: hidden;
+    max-height: 0px;
+    transition: max-height 0.5s ease-out; 
+
+}
+
+.enroll-subject-sched-body.show {
+    opacity: 1;
+     padding: 12px;
+    max-height: 500px;
+    overflow: hidden;
+} 
+
+
+.enroll-subject-sched-item {
+    width: 45%;
+    display: flex;
+    flex-direction: row;
+    overflow: hidden;
+    border-radius: 8px;
+    border: 1px solid lightgray;
+    align-items: center;
+    gap: 10px;
+    
+
+
+}
+
+.enroll-subject-sched-item:hover {
+    background-color: linen;
+
+}
+
+
+.enroll-subject-sched-item div {
+    background-color: rgb(235, 233, 233);
+    padding: 25px 10px;
+
+}
+
+.enroll-subject-sched-item span {
+    text-align: end;
+    margin-left: auto;
+    padding-right: 10px;
+
+}
+
+.enroll-subject-summary{
+
+    background-color: #ebebeb;
+    padding: 10px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.enroll-subject-summary div{
+
+    display: flex;
+    flex-direction: column;
+}
+
+.enroll-subject-summary div div{
+    display: flex;
+    flex-direction: row; 
+    gap: 10px;
+}
+
+.enroll-takeNote{
+    margin-top: 20px;
+    background-color: #ebebeb;
+    padding: 10px;
+    border-radius: 15px;
+    border-left: 4px solid red;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.enroll-takeNote div{
+     
+    display: flex;
+    flex-direction: column;
+    padding: 10px 20px;
+
+}
+
+.enroll-takeNote div ul{
+     
+    padding-left: 40px;
+
+}
+
+.enroll-submit-btn{
+ margin-right: 50% !important; 
+ padding-top: 10px;
+ 
+
+}
+
+.enroll-submit-btn a{ 
+    width: 400px !important;
+   
+   }

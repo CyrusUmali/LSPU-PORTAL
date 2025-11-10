@@ -1,0 +1,241 @@
+   .report-card-container {
+
+       overflow: hidden;
+       background-color: rgb(255, 255, 255);
+       margin: 19px;
+       /* height: 90%; */
+       font-size: 14px;
+       /* overflow: scroll; */
+       height: 90%;
+       font-family: signika, sans-serif;
+
+   }
+
+
+
+   .report-card-header {
+
+       background-color: #f6f6f6;
+       line-height: 22px;
+       box-sizing: border-box;
+       border-bottom: 3px solid #ffbd2e;
+       padding: 10px 15px;
+       font-size: 14px;
+       display: flex;
+       align-items: center;
+       justify-content: space-between;
+
+
+   }
+
+
+   .report-card-table {
+       border-collapse: separate;
+       border-spacing: 0 3px;
+       width: 100%;
+       max-width: 100%;
+       margin-bottom: 20px;
+       text-align: left;    
+       padding: 5px;
+
+
+
+   }
+
+   .report-card-table-header {
+ 
+       /* text-align: left; */
+       padding: 5px;
+
+   }
+
+   .report-card-table-header th {
+       /* border-top: 1px solid #ddd; */
+       padding: 8px;
+       background-color: #eeeeee;
+
+   }
+
+
+
+
+   .report-card-semester semester {
+       color: red
+   }
+
+
+
+
+
+
+
+   .subject-row:nth-child(even) td {
+
+       background-color: transparent;
+       padding: 5px;
+
+
+   }
+
+   .subject-row:nth-child(even):hover {
+
+       background-color: #ced2d5;
+
+
+
+   }
+
+
+   .subject-row:nth-child(even) td:first-child {
+
+       background-color: transparent;
+       border-radius: 14px 0px 0px 14px;
+
+   }
+
+   .subject-row:nth-child(even) td:last-child {
+
+       background-color: transparent;
+       border-radius: 0px 14px 14px 0px;
+
+   }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   .subject-row:nth-child(odd) td {
+
+       background-color: #eeeeee;
+       padding: 5px;
+
+
+   }
+
+
+   .subject-row:nth-child(odd):hover td,
+   .subject-row:nth-child(odd):hover td:first-child,
+   .subject-row:nth-child(odd):hover td:last-child {
+       background-color: #ced2d5;
+
+   }
+
+   .subject-row:nth-child(odd) td:first-child {
+
+       background-color: #eeeeee;
+       border-radius: 14px 0px 0px 14px;
+
+   }
+
+   .subject-row:nth-child(odd) td:last-child {
+
+       background-color: #eeeeee;
+       border-radius: 0px 14px 14px 0px;
+
+   }
+
+
+
+
+
+   .units-text-center {
+       text-align: center;
+
+   }
+
+   .units-text-right {
+       text-align: right;
+   }
+
+
+   .report-card-unit td {
+       vertical-align: middle;
+       padding: 5px;
+       background-color: gold;
+
+   }
+
+   .report-card-unit td:first-child {
+       border-top-left-radius: 10px;
+       border-bottom-left-radius: 10px;
+   }
+
+   .report-card-unit td:last-child {
+       border-top-right-radius: 10px;
+       border-bottom-right-radius: 10px;
+   }
+
+   .report-card-header-btn {
+       /* position: relative; */
+       float: right;
+       height: 30px;
+       width: 80px;
+       box-shadow: 0 5px 5px rgba(80, 80, 80, .12);
+       /* bottom: 13px; */
+       background-color: #ece9d8;
+       color: dimgray;
+       border: 1px solid silver;
+
+       display: flex;
+       flex-direction: row;
+       justify-content: center;
+       align-items: center;
+       gap: 7px;
+   }
+
+   .report-card-sem-ctrl {
+    position: relative  ;
+       float: right;
+       color: #555;
+       background-color: #fff; 
+       border: 1px solid #ccc;
+       border-radius: .75em;
+       width: 100%;
+       font-size: 14px;
+       /* bottom: 10px; */
+       height: 34px;
+       padding: 6px 12px;
+      
+       line-height: 1.42857143;
+
+       /* display: block; */
+       /* 
+      
+      
+       */
+      
+   }
+
+
+
+
+
+
+   .success-remarks span {
+       background-color: #5cb85c;
+       color: white;
+       text-align: center;
+
+
+       padding: .2em .6em .3em;
+       font-size: 75%;
+       font-weight: 700;
+       line-height: 1;
+
+       white-space: nowrap;
+       vertical-align: baseline;
+       border-radius: .25em;
+
+   }

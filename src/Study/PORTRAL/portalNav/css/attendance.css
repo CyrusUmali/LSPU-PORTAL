@@ -1,0 +1,501 @@
+.attendance-container {
+    background-color: rgb(255, 255, 255);
+    margin: 19px;
+    /* height: 380px; */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    position: relative;
+
+}
+
+
+
+.attendance-header {
+
+
+    background: #f6f6f6;
+    border-radius: 5px 5px 0 0;
+    position: relative;
+    border-bottom: 2px solid #ffbd2e;
+    padding: 10px 15px;
+
+}
+
+.attendance-footer {
+    border: 1px solid #ccc;
+    background: #f6f6f6;
+    border-radius: 0 0 5px 5px;
+    position: relative;
+    /* padding: 1px 15px; */
+    padding: 10px;
+
+}
+
+.attendance-filter-btn {
+
+    box-shadow: 0 5px 5px rgba(80, 80, 80, .12);
+    white-space: normal;
+    background-color: #ece9d8;
+    color: dimgray;
+    border: 1px solid silver;
+    border-radius: .75em;
+    width: 13%;
+    height: 34px;
+
+}
+
+
+
+.attendance-body {
+
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+
+@media screen and (max-width: 764px) {
+
+    .attendance-body-content {
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        flex-direction: column;
+        margin: 15px;
+        width: 100% !important;
+        gap: 8px;
+    }
+
+    .attendance-input {
+        width: 100% !important;
+    }
+
+    .attendance-filter-btn {
+
+
+        width: 100% !important;
+
+
+    }
+
+
+    .attendance-report-container .tools {
+        display: flex;
+        flex-direction: column !important;
+
+    }
+
+    .attendance-report-searchbar-cont {
+        width: 100% !important;
+    }
+
+    .attendance-report-searchbar {
+        width: 100% !important;
+    }
+
+    .attendance-report-toolbar {
+        width: 100% !important;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+    .attendance-report-legends {
+        /* background-color: red; */
+        /* padding: 0px !important; */
+        display: flex;
+        align-items: center;
+        justify-content: space-around !important;
+
+    }
+
+    .attendance-report-legends ul {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+
+    .attendance-report-legends ul li {
+        white-space: nowrap;
+        /* background-color: orange !important; */
+        width: 55% !important;
+    }
+
+    .attendance-report-footer {
+   margin: unset;
+        /* background-color: red; */
+        justify-content: center !important;
+        align-items: center !important;
+    }
+    .attendance-report-footer ul{
+        margin: unset !important;
+    }
+
+ 
+
+
+}
+
+.attendance-report-container .tools {
+    display: flex;
+    flex-direction: row;
+    margin: 10px;
+
+}
+
+.attendance-body-content {
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    margin: 15px;
+    width: 40%;
+    gap: 8px;
+
+
+}
+
+
+
+
+
+
+.month-picker-cont {
+    z-index: 5;
+    position: absolute;
+    top: 62%;
+    /* left: 42%; */
+    width: 15%;
+    /* Set the width as a percentage of the parent container */
+    /* transform: translate(-50%, -50%); */
+    background-color: white;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+
+    align-self: flex-start;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    padding: 7px;
+    gap: 5px;
+
+    box-shadow: 0 6px 12px rgba(0, 0, 0, .175);
+
+}
+
+.month-picker-header {
+
+    /* background-color: red;  */
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+
+.month-picker-header i {
+
+    padding-top: 8px;
+    padding-bottom: 8px;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+
+.month-picker-header :not(:first-child):not(:last-child) {
+
+    /* background-color: aqua; */
+    flex: 70%;
+
+}
+
+.month-picker-header :first-child,
+.month-picker-header :last-child {
+    /* background-color: #ffbd2e; */
+    flex: 15%;
+    letter-spacing: -3px;
+}
+
+
+/* HOVER */
+.month-picker-header :last-child:hover {
+    background-color: #ffbd2e;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.month-picker-header :first-child:hover {
+    background-color: #ffbd2e;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.year-picker:hover {
+    background-color: #eeeeee;
+    border-radius: 4px;
+
+}
+
+
+
+
+
+
+
+
+
+
+.month-picker-body {
+
+    display: grid;
+
+    width: 90%;
+
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 4px;
+
+
+}
+
+.month-picker-body span {
+
+    /* background-color: orange; */
+    padding: 20px 0px 20px 0px;
+    text-align: center;
+    font-size: 12px;
+    border-radius: 7px;
+
+}
+
+.month-picker-body span:hover {
+
+    background-color: orange;
+    /* padding: 20px 0px 20px 0px; */
+    /* text-align: center; */
+    /* font-size: 12px; */
+    border-radius: 7px;
+    color: white;
+
+}
+
+.month-picker-body span:active {
+
+    background-color: rgb(0, 17, 255);
+    /* padding: 20px 0px 20px 0px; */
+    /* text-align: center; */
+    /* font-size: 12px; */
+    border-radius: 7px;
+    color: white;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.attendance-report-container {
+
+    background-color: rgb(255, 255, 255);
+
+    margin: 19px;
+
+    height: auto;   border: 1px solid #ccc;
+    border-radius: 5px;
+
+}
+
+
+
+
+.attendance-report-header {
+
+    background: #f6f6f6;
+    border-radius: 5px 5px 0 0;
+    position: relative;
+    border-bottom: 2px solid #ffbd2e;
+    padding: 10px 15px;
+}
+
+.attendance-report-toolbar {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    vertical-align: middle;
+    line-height: 22px;
+    width: 50%;
+}
+
+
+
+.attendance-report-toolbar button {
+    background-color: #f7f3f2;
+    box-shadow: 0 5px 5px rgba(80, 80, 80, .12);
+    margin-left: 0;
+    color: #555;
+    border: 0;
+    border-bottom: 1px solid #d8d8d8;
+    border-radius: 0;
+    margin: 4px;
+    /* padding: 5px 10px; */
+    height: 32px;
+    width: 30px;
+    position: relative;
+    float: left;
+    white-space: normal;
+    transition: .3s;
+
+}
+
+.attendance-report-toolbar button:hover {
+    background-color: gainsboro;
+}
+
+
+
+
+
+.attendance-report-table {
+    background-color: #ffffff;
+    margin: 20px;
+
+}
+
+
+
+.attendance-input {}
+
+
+.attendance-input {
+
+
+    all: unset;
+    display: flex;
+    width: 100%;
+    height: 34px;
+    /* padding: 6px 12px; */
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #555;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    border-radius: .75em 0px 0px .75em;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075);
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075);
+    transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+}
+
+.attendance-report-searchbar-cont {
+    position: relative;
+    display: flex;
+    vertical-align: middle;
+    line-height: 22px;
+    width: 50%;
+    justify-content: right;
+
+
+}
+
+.attendance-report-searchbar {
+
+    all: unset;
+    display: flex;
+    width: 40%;
+    height: 34px;
+    padding-left: 15px;
+    /* padding: 6px 12px; */
+    font-size: 14px;
+    line-height: 1.42857143;
+    color: #555;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    border-radius: .75em;
+    -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075);
+    box-shadow: inset 0 1px 1px rgba(0, 0, 0, .075);
+    transition: border-color ease-in-out .15s, box-shadow ease-in-out .15s;
+
+}
+
+
+
+
+.attendance-input:focus {
+    border: 1px solid skyblue;
+    box-shadow: 0 0 10px rgba(0, 128, 255, 0.3);
+}
+
+
+.attendance-report-footer {
+
+    display: flex;
+    padding-bottom: 15px;
+    /* float: right; */
+    margin-right: 20px;
+    border-radius: 4px;
+}
+
+.attendance-report-footer ul {
+    margin-left: auto;
+}
+
+.attendance-report-page-ctrl {
+    color: white;
+
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+
+}
+
+.attendance-report-page-ctrl li {
+
+    padding: 7px 12px;
+    background-color: #ffbd2e;
+
+
+}
+
+
+.attendance-report-page-ctrl li:last-child {
+    background-color: white;
+    border: 1px solid #ddd9d9;
+    border-radius: 0 4px 4px 0;
+    color: #555;
+}
+
+.attendance-report-page-ctrl li:first-child {
+    background-color: white;
+    border: 1px solid #ddd9d9;
+    border-radius: 4px 0 0 4px;
+    color: #555;
+}
+
+
+.attendance-report-legends {
+
+    padding: 15px;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+}
+
+.attendance-report-legends ul {
+
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+
+}

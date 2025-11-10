@@ -1,0 +1,66 @@
+.Study-Container {
+  background-color: rgb(255, 255, 255);
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column }
+
+  .body-cont{
+background-color: orange;
+display: flex;
+flex-direction: column;
+position: absolute;
+height: 100vh;
+width: 600px;
+
+left: 50%;
+transform: translateX(-50%);
+
+  }
+
+  .question-cont{
+
+    background-color: yellow;
+    margin-top: 50px;
+    text-align: center;
+    margin-bottom: 50px;
+  }
+
+.answer-cont{
+
+  background-color: white;
+  border-radius: 8px;
+  margin: 14px;
+  height: auto;
+  max-height: 40vh;overflow-y: scroll;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  padding-top: 100px;
+box-sizing: border-box;
+}
+
+.answer-cont::-webkit-scrollbar{
+width: 0;
+
+
+   
+ 
+}
+
+  .content-ctrl{
+    
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   align-items: center;
+   /* margin-top: auto; */
+   background-color: aqua;
+ gap: 10px;
+ margin-bottom: 20px;
+ /* padding-bottom: 50px; */
+  }
+  .content-ctrl button{ 
+      padding: 10px;
+   }

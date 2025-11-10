@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/static/css/main.60f643cb.css",
+    "main.js": "/static/js/main.0a9d3a20.js",
+    "static/media/auth_bg.jpg": "/static/media/auth_bg.11cafffaa8e3ab088b5b.jpg",
+    "static/media/auth2_bg.jpg": "/static/media/auth2_bg.3a7e53c9e78156466d53.jpg",
+    "static/media/profile_bg.png": "/static/media/profile_bg.109e51701d2ad1948067.png",
+    "static/media/bg1.png": "/static/media/bg1.443b60739329ea96d2b5.png",
+    "static/media/defualtPhoto.png": "/static/media/defualtPhoto.9a74c0b82abac79f7654.png",
+    "static/media/lspuappnobgnologo.png": "/static/media/lspuappnobgnologo.9f8a910ce39ef80cbb37.png",
+    "static/media/lspu-logo.png": "/static/media/lspu-logo.6ec79ad3978822766f27.png",
+    "static/media/feeGraph.png": "/static/media/feeGraph.e62094c333288f687665.png",
+    "index.html": "/index.html",
+    "main.60f643cb.css.map": "/static/css/main.60f643cb.css.map",
+    "main.0a9d3a20.js.map": "/static/js/main.0a9d3a20.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.60f643cb.css",
+    "static/js/main.0a9d3a20.js"
+  ]
+}
